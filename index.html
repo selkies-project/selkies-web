@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://raw.githubusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://raw.githubusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'">
     <title>Selkies | Linux desktops and applications in any web browser</title>
     <meta name="description" content="Selkies is the open-source, GPU-accelerated platform that streams Linux X11 and Wayland desktops and applications to any web browser at 60+ FPS. H.264, H.265, VP8, VP9, or AV1 over WebSockets or WebRTC, zero-copy GPU capture, damage-aware hybrid streaming, webcam, microphone, gamepads, printing, dual monitors, and more. Free forever.">
     <meta name="author" content="The Selkies Project">
@@ -116,12 +116,12 @@
                 <h1 class="hero-title" data-split>
                     A Linux desktop in the browser that feels like a <em>local monitor.</em>
                 </h1>
-                <p class="hero-text reveal" style="--d:.35s">
+                <p class="hero-text reveal" data-d=".35s">
                     Selkies streams X11 desktops, Wayland desktops, and single applications to any web browser at 60+ frames per second.
                     H.264, H.265, VP8, VP9, or AV1 over WebSockets or WebRTC, encoded on the GPU, damage-aware, and free forever.
                     Not a screen-scraper. Not just a video stream. The best of both, built for the modern web.
                 </p>
-                <div class="hero-actions reveal" style="--d:.45s">
+                <div class="hero-actions reveal" data-d=".45s">
                     <a href="#start" class="btn btn-primary btn-lg magnetic">
                         Get started
                         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -129,12 +129,12 @@
                     <a href="https://docs.selkies.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg magnetic">Read the docs</a>
                     <a href="https://discord.gg/wDNGDeSW5F" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg magnetic">Join Discord</a>
                 </div>
-                <ul class="hero-badges reveal" style="--d:.55s" aria-label="Compatibility">
+                <ul class="hero-badges reveal" data-d=".55s" aria-label="Compatibility">
                     <li>Chromium</li><li>Firefox</li><li>Safari</li><li>X11</li><li>Wayland</li><li>NVIDIA</li><li>Intel</li><li>AMD</li>
                 </ul>
             </div>
 
-            <div class="hero-visual reveal" style="--d:.3s">
+            <div class="hero-visual reveal" data-d=".3s">
                 <div class="browser-mock tilt" data-tilt-max="6">
                     <div class="browser-chrome">
                         <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
@@ -161,10 +161,10 @@
         <div class="container">
             <ul class="stat-strip">
                 <li class="reveal"><strong><span data-count="60">0</span>+</strong><span>FPS at 1080p, even on a software encoder</span></li>
-                <li class="reveal" style="--d:.08s"><strong><span data-count="1">0</span></strong><span>TCP port, through any reverse proxy</span></li>
-                <li class="reveal" style="--d:.16s"><strong><span data-count="0">0</span></strong><span>client installs, plugins, or agents</span></li>
-                <li class="reveal" style="--d:.24s"><strong><span data-count="5">0</span></strong><span>codecs, H.264, H.265, VP8, VP9, and AV1</span></li>
-                <li class="reveal" style="--d:.32s"><strong>MPL&#8209;2.0</strong><span>open source, free forever</span></li>
+                <li class="reveal" data-d=".08s"><strong><span data-count="1">0</span></strong><span>TCP port, through any reverse proxy</span></li>
+                <li class="reveal" data-d=".16s"><strong><span data-count="0">0</span></strong><span>client installs, plugins, or agents</span></li>
+                <li class="reveal" data-d=".24s"><strong><span data-count="5">0</span></strong><span>codecs, H.264, H.265, VP8, VP9, and AV1</span></li>
+                <li class="reveal" data-d=".32s"><strong>MPL&#8209;2.0</strong><span>open source, free forever</span></li>
             </ul>
         </div>
     </section>
@@ -196,7 +196,7 @@
                     <h3>Only the motion pays</h3>
                     <p>Rotate a model in a viewport and the codec spends its bits on the viewport. The toolbars, panels, and text around it are never hit with a low-quality keyframe, so everything that held still stays legible while the motion runs. That is a video codec steered by motion, not a screen cut into rectangles.</p>
                 </article>
-                <article class="hybrid-card reveal" style="--d:.1s">
+                <article class="hybrid-card reveal" data-d=".1s">
                     <div class="hybrid-vis" aria-hidden="true">
                         <div class="stripes" data-mode="idle">
                             <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
@@ -206,7 +206,7 @@
                     <h3>No motion, no frames</h3>
                     <p>A still screen costs nothing. Capture is damage-gated on both X11 and Wayland, a blinking cursor costs its own few pixels and nothing more, and audio silence is dropped before it is ever encoded.</p>
                 </article>
-                <article class="hybrid-card reveal" style="--d:.2s">
+                <article class="hybrid-card reveal" data-d=".2s">
                     <div class="hybrid-vis" aria-hidden="true">
                         <div class="stripes" data-mode="paint">
                             <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
@@ -251,77 +251,77 @@
                     <h3>Webcam forwarding</h3>
                     <p>Your browser's camera becomes a real V4L2 device inside the session. Video calls, OBS, OpenCV, all of it, decoded off the GIL with zero copies in Python.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.05s">
+                <article class="feature-card reveal spotlight" data-d=".05s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zM19 11a7 7 0 0 1-14 0M12 18v3M8 21h8"/></svg></div>
                     <h3>Microphone uplink</h3>
                     <p>Opus-encoded audio from your mic shows up as an ordinary PulseAudio source. Applications record it like any capture device.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.1s">
+                <article class="feature-card reveal spotlight" data-d=".1s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM7 9h.01M11 9h.01M15 9h.01M7 13h10"/></svg></div>
                     <h3>Any language, any layout</h3>
                     <p>Full IME composition streaming, non-Latin layouts, and modifier healing across browsers. Type Japanese, Korean, Arabic, or Dvorak and it just works.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.15s">
+                <article class="feature-card reveal spotlight" data-d=".15s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M2 5h9v11H2zM13 8h9v11h-9zM6 20h1M17 22h1"/></svg></div>
                     <h3>Dual monitors</h3>
                     <p>One click adds a second screen as a companion browser window. Drag it to your other physical monitor and you have a real extended desktop.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.2s">
+                <article class="feature-card reveal spotlight" data-d=".2s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 4 4v1a4 4 0 0 1-4 4h-1l-2-2H9l-2 2H6a4 4 0 0 1-4-4v-1a4 4 0 0 1 4-4zM7 11v3M5.5 12.5h3M16 11h.01M18 13h.01"/></svg></div>
                     <h3>Gamepads, real and touch</h3>
                     <p>Browser gamepads are injected as kernel-style joysticks that Steam and Proton see. On phones and tablets, a customizable on-screen touch gamepad fills in.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.25s">
+                <article class="feature-card reveal spotlight" data-d=".25s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M9 3h6v4H9zM6 5H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-1M8 13l2 2 4-4"/></svg></div>
                     <h3>Two-way clipboard, text and images</h3>
                     <p>Copy and paste in both directions, including binary image clipboards. Large payloads are chunked automatically across Chromium, Firefox, and Safari.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.3s">
+                <article class="feature-card reveal spotlight" data-d=".3s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></div>
                     <h3>File uploads and downloads</h3>
                     <p>Drag files into the session or browse and pull them out. Transfers are paced against the video stream end to end, so a big upload never stalls your desktop.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.35s">
+                <article class="feature-card reveal spotlight" data-d=".35s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M16 11a4 4 0 1 0-8 0 4 4 0 0 0 8 0zM4 21a8 8 0 0 1 16 0M20 8a3 3 0 1 0 0-6"/></svg></div>
                     <h3>Session sharing</h3>
                     <p>Hand out viewer links, or player 2 through 4 links that drive their own gamepad slot. Roles are enforced on the server, not trusted from the page.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.4s">
+                <article class="feature-card reveal spotlight" data-d=".4s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M4 4h16v10H4zM10 18h4M12 14v4M8 8l2 2-2 2M12 12h4"/></svg></div>
                     <h3>Gaming mode</h3>
                     <p>Fullscreen with the pointer and keyboard held, raw mouse motion with no acceleration curve, and Escape, Alt+Tab, and every chord delivered to the game.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.45s">
+                <article class="feature-card reveal spotlight" data-d=".45s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6M3 18a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3M21 18a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></div>
                     <h3>Surround audio</h3>
                     <p>Full-band Opus with silence gating and optional redundancy. Mono, stereo, 5.1, and 7.1 layouts that Chromium decodes natively.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.5s">
+                <article class="feature-card reveal spotlight" data-d=".5s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M12 2l7 4v6c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-4zM9 12l2 2 4-4"/></svg></div>
                     <h3>Secure by design</h3>
                     <p>HTTPS out of the box, HTTP Basic auth or any reverse proxy in front, and a token-based Secure Mode that provisions per-session roles. Every exposed interface has been through a security review, and the parsers for what a peer sends are fuzzed.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.55s">
+                <article class="feature-card reveal spotlight" data-d=".55s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M12 8V4H8M4 8h16v12H4zM8 12h.01M16 12h.01M9 16h6M2 14h2M20 14h2"/></svg></div>
                     <h3>Built for AI agents</h3>
                     <p>A Computer Use API dumps screenshots and drives keyboard and mouse, so agents can operate a full desktop through the same pipeline you watch.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.6s">
+                <article class="feature-card reveal spotlight" data-d=".6s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M7 9V4h10v5M6 18H4v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6h-2M7 14h10v7H7z"/></svg></div>
                     <h3>Printing</h3>
                     <p>The session has a printer. Anything printed to it lands in your browser's print dialog, or as a PDF in the side menu, with no privilege and nothing under /etc.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.65s">
+                <article class="feature-card reveal spotlight" data-d=".65s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5M15 17l2 2 3-3"/></svg></div>
                     <h3>Audit trail</h3>
                     <p>Every clipboard transfer, file upload, download, print, connect, and recording posted as JSON to a webhook you name. Metadata only, never content.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.7s">
+                <article class="feature-card reveal spotlight" data-d=".7s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></div>
                     <h3>Operator API</h3>
                     <p>Start and stop MP4 recordings, take a PNG screenshot, list and close connected pages, over HTTP with the master token. Automate the session from outside.</p>
                 </article>
-                <article class="feature-card reveal spotlight" style="--d:.75s">
+                <article class="feature-card reveal spotlight" data-d=".75s">
                     <div class="fi"><svg viewBox="0 0 24 24"><path d="M3 5h12v9H3zM9 14v4M6 18h6M15 10h6v9h-6zM18 19v2"/></svg></div>
                     <h3>Several pages, one session</h3>
                     <p>Open the same session in a second tab or another browser and it joins beside the first, both streaming and both driving input, instead of taking over.</p>
@@ -341,7 +341,7 @@
                     <img src="img/phone-touch-gamepad.webp" width="1688" height="780" loading="lazy" alt="Selkies on a phone in landscape with the on-screen touch gamepad over the desktop: a left stick, a D-pad, A B X Y buttons, shoulder buttons, and a keyboard button">
                     <figcaption>On a phone: the mobile dashboard with a modifier key bar, a pop-up keyboard, and the customizable touch gamepad.</figcaption>
                 </figure>
-                <figure class="shot reveal" style="--d:.08s">
+                <figure class="shot reveal" data-d=".08s">
                     <img src="img/apps-manager.webp" width="1600" height="750" loading="lazy" alt="The in-session app manager: a searchable grid of application icons from the proot-apps catalog over the running desktop">
                     <figcaption>The in-session app manager installs <a href="https://github.com/linuxserver/proot-apps" target="_blank" rel="noopener noreferrer">PRoot Apps</a> into a running desktop with one click: portable applications that live in the home directory and move with it from container to container.</figcaption>
                 </figure>
@@ -448,15 +448,15 @@
                     <strong>Zero copy on X11</strong>
                     <p>On NVIDIA, NvFBC composites the screen straight into video memory and NVENC encodes that buffer in place: 2.5 ms a frame on a V100 where a readback took 5.2. Elsewhere the X server draws on the GPU and each frame is one DRI3 blit into a dmabuf the encoder owns.</p>
                 </div>
-                <div class="fact reveal" style="--d:.08s">
+                <div class="fact reveal" data-d=".08s">
                     <strong>Zero copy on Wayland</strong>
                     <p>Frames flow as dmabufs from the compositor's GBM buffers straight into the hardware encoder. The CPU never sees a pixel, and encoded bytes reach Python through the buffer protocol, uncopied.</p>
                 </div>
-                <div class="fact reveal" style="--d:.16s">
+                <div class="fact reveal" data-d=".16s">
                     <strong>Hardware first, always a fallback</strong>
                     <p>NVENC on NVIDIA, VA-API on Intel and AMD, Tegra on a Jetson, then x264, x265, libvpx, or SVT-AV1 in software, with JPEG kept around for browsers too old for WebCodecs. Something always works.</p>
                 </div>
-                <div class="fact reveal" style="--d:.24s">
+                <div class="fact reveal" data-d=".24s">
                     <strong>Hardware decode in the browser</strong>
                     <p>WebCodecs on WebSockets, the native RTC decoder on WebRTC. Either way the browser hardware-decodes the codec it negotiated, your laptop stays cool, and there is no plugin to install.</p>
                 </div>
@@ -510,7 +510,7 @@
   ghcr.io/selkies-project/selkies/desktop:latest-ubuntu26.04</code></pre>
                 </div>
             </div>
-            <div class="split-visual reveal" style="--d:.15s">
+            <div class="split-visual reveal" data-d=".15s">
                 <figure class="shot panel">
                     <img src="img/panel-stats.webp" width="560" height="1330" loading="lazy" alt="The Stats panel: encoder VA-API H.264, capture Wayland zero-copy, decoder hardware, connection WebSockets, with frame rate, bandwidth, and latency graphs and the per-stage timings below">
                 </figure>
@@ -544,7 +544,7 @@
                     <span class="pill">Dual mode <small>swap live</small></span>
                 </div>
             </div>
-            <div class="split-visual reveal" style="--d:.15s">
+            <div class="split-visual reveal" data-d=".15s">
                 <div class="net-stack" aria-hidden="true">
                     <div class="net-diagram">
                         <span class="net-label">WebRTC</span>
@@ -582,27 +582,27 @@
                     <h3>Web-native VDI</h3>
                     <p>Replace virtual machines with containers. No special devices, no root, no systemd. Hundreds of desktops per host, each behind one URL.</p>
                 </article>
-                <article class="usecase reveal" style="--d:.06s">
+                <article class="usecase reveal" data-d=".06s">
                     <span class="uc-num">02</span>
                     <h3>Remote browser isolation</h3>
                     <p>Open links, files, and downloads in a throwaway container instead of on the endpoint. The pixels come back; the malware does not.</p>
                 </article>
-                <article class="usecase reveal" style="--d:.12s">
+                <article class="usecase reveal" data-d=".12s">
                     <span class="uc-num">03</span>
                     <h3>Research and HPC</h3>
                     <p>GUI tools on SLURM clusters through Apptainer, and <code>selkies session</code> is how Jupyter, Coder, and Open OnDemand start it. Born at Google, matured at UC San Diego's National Research Platform.</p>
                 </article>
-                <article class="usecase reveal" style="--d:.18s">
+                <article class="usecase reveal" data-d=".18s">
                     <span class="uc-num">04</span>
                     <h3>Cloud gaming</h3>
                     <p>Steam, Proton, and Wine at 60+ FPS with gamepad passthrough, pointer lock, and couch co-op links for players two through four.</p>
                 </article>
-                <article class="usecase reveal" style="--d:.24s">
+                <article class="usecase reveal" data-d=".24s">
                     <span class="uc-num">05</span>
                     <h3>Creative and 3D work</h3>
                     <p>Blender, FreeCAD, DaVinci-class workloads with real GPU acceleration and 4:4:4 color, streamed like a local monitor.</p>
                 </article>
-                <article class="usecase reveal" style="--d:.3s">
+                <article class="usecase reveal" data-d=".3s">
                     <span class="uc-num">06</span>
                     <h3>AI agents and automation</h3>
                     <p>A Computer Use API and text control plane let agents see and drive a full desktop while you watch the same stream.</p>
@@ -621,7 +621,7 @@
                     </video>
                 </div>
             </div>
-            <div class="split-copy reveal" style="--d:.15s">
+            <div class="split-copy reveal" data-d=".15s">
                 <span class="eyebrow">See it move</span>
                 <h2>Full-motion gaming, <span class="grad">in a browser tab.</span></h2>
                 <p>
@@ -653,49 +653,49 @@
                     <p>The streaming platform itself: the Python runtime, the WebCodecs web client, the dashboards, the interposers, and the container images.</p>
                     <span class="eco-link">selkies-project/selkies</span>
                 </a>
-                <a class="eco-card reveal spotlight" style="--d:.05s" href="https://github.com/selkies-project/pixelflux" target="_blank" rel="noopener noreferrer">
+                <a class="eco-card reveal spotlight" data-d=".05s" href="https://github.com/selkies-project/pixelflux" target="_blank" rel="noopener noreferrer">
                     <div class="eco-head"><span class="eco-glyph">&#9638;</span><span class="eco-tag">rust</span></div>
                     <h3>pixelflux</h3>
                     <p>The pixel pipeline. Zero-copy X11 and Wayland capture, damage tracking, H.264, H.265, VP8, VP9, AV1, and JPEG on NVENC, VA-API, Tegra, or in software, a virtual camera, a recorder, and a Computer Use API.</p>
                     <span class="eco-link">selkies-project/pixelflux</span>
                 </a>
-                <a class="eco-card reveal spotlight" style="--d:.1s" href="https://github.com/selkies-project/pcmflux" target="_blank" rel="noopener noreferrer">
+                <a class="eco-card reveal spotlight" data-d=".1s" href="https://github.com/selkies-project/pcmflux" target="_blank" rel="noopener noreferrer">
                     <div class="eco-head"><span class="eco-glyph">&#9835;</span><span class="eco-tag">rust</span></div>
                     <h3>pcmflux</h3>
                     <p>The audio pipeline. PulseAudio capture to Opus with silence detection, RED redundancy, surround layouts, and microphone playback for the uplink.</p>
                     <span class="eco-link">selkies-project/pcmflux</span>
                 </a>
-                <a class="eco-card reveal spotlight" style="--d:.15s" href="https://sealskin.app/" target="_blank" rel="noopener noreferrer">
+                <a class="eco-card reveal spotlight" data-d=".15s" href="https://sealskin.app/" target="_blank" rel="noopener noreferrer">
                     <div class="eco-head"><img src="img/sealskin.svg" alt="" width="40" height="40" class="eco-logo"><span class="eco-tag">platform</span></div>
                     <h3>Sealskin</h3>
                     <p>Your browser is your new computer. Self-hosted browser isolation and app streaming with browser extensions, iOS and Android apps, and collaboration rooms.</p>
                     <span class="eco-link">sealskin.app</span>
                 </a>
-                <a class="eco-card reveal spotlight" style="--d:.2s" href="https://github.com/linuxserver/docker-baseimage-selkies" target="_blank" rel="noopener noreferrer">
+                <a class="eco-card reveal spotlight" data-d=".2s" href="https://github.com/linuxserver/docker-baseimage-selkies" target="_blank" rel="noopener noreferrer">
                     <div class="eco-head"><span class="eco-glyph">&#9776;</span><span class="eco-tag">linuxserver.io</span></div>
                     <h3>Selkies base images</h3>
                     <p>The LinuxServer.io base for every web-native desktop container: GPU auto-detection, hardening presets, watermarks, subfolder proxies, DinD, and more.</p>
                     <span class="eco-link">linuxserver/docker-baseimage-selkies</span>
                 </a>
-                <a class="eco-card reveal spotlight" style="--d:.25s" href="https://github.com/linuxserver/docker-webtop" target="_blank" rel="noopener noreferrer">
+                <a class="eco-card reveal spotlight" data-d=".25s" href="https://github.com/linuxserver/docker-webtop" target="_blank" rel="noopener noreferrer">
                     <div class="eco-head"><span class="eco-glyph">&#9974;</span><span class="eco-tag">linuxserver.io</span></div>
                     <h3>Webtop and 100+ apps</h3>
                     <p>Full desktops in KDE, XFCE, MATE, i3, and more, plus a library of single-application containers. Hundreds of millions of pulls across the family.</p>
                     <span class="eco-link">linuxserver/docker-webtop</span>
                 </a>
-                <a class="eco-card reveal spotlight" style="--d:.3s" href="https://github.com/linuxserver/sealskin-apps" target="_blank" rel="noopener noreferrer">
+                <a class="eco-card reveal spotlight" data-d=".3s" href="https://github.com/linuxserver/sealskin-apps" target="_blank" rel="noopener noreferrer">
                     <div class="eco-head"><span class="eco-glyph">&#9783;</span><span class="eco-tag">catalog</span></div>
                     <h3>Sealskin app store</h3>
                     <p>The manifest of every launchable application, its file associations, GPU flags, and autostart scripts, in X11 and Wayland flavors.</p>
                     <span class="eco-link">linuxserver/sealskin-apps</span>
                 </a>
-                <a class="eco-card reveal spotlight" style="--d:.35s" href="https://github.com/linuxserver/proot-apps" target="_blank" rel="noopener noreferrer">
+                <a class="eco-card reveal spotlight" data-d=".35s" href="https://github.com/linuxserver/proot-apps" target="_blank" rel="noopener noreferrer">
                     <div class="eco-head"><img src="img/proot-next.svg" alt="" width="40" height="40" class="eco-logo"><span class="eco-tag">portable apps</span></div>
                     <h3>PRoot Apps and proot-next</h3>
                     <p>A growing catalog of desktop applications, each bundled with its toolchain, installed into the home directory with no privileges and carried between containers. Built on proot-next, PRoot rewritten from the ground up in Rust.</p>
                     <span class="eco-link">linuxserver/proot-apps</span>
                 </a>
-                <a class="eco-card reveal spotlight" style="--d:.4s" href="https://docs.selkies.io/" target="_blank" rel="noopener noreferrer">
+                <a class="eco-card reveal spotlight" data-d=".4s" href="https://docs.selkies.io/" target="_blank" rel="noopener noreferrer">
                     <div class="eco-head"><span class="eco-glyph">&#9998;</span><span class="eco-tag">docs</span></div>
                     <h3>Documentation</h3>
                     <p>Getting started, native installs and AppImages, every setting with its flag and default, firewall guidance, secure mode, and the developer reference.</p>
@@ -721,10 +721,10 @@
             </div>
             <ol class="timeline">
                 <li class="reveal"><span class="tl-dot"></span><h3>Born inside Google</h3><p>Started by Google engineers as a reference for GPU-accelerated streaming over WebRTC on Kubernetes.</p></li>
-                <li class="reveal" style="--d:.08s"><span class="tl-dot"></span><h3>Open-sourced and adopted by research</h3><p>Developed by academic researchers for HPC and scientific workloads.</p></li>
-                <li class="reveal" style="--d:.16s"><span class="tl-dot"></span><h3>LinuxServer.io goes all in</h3><p>The LinuxServer.io community replaced its VNC base images with Selkies across every desktop container, bringing a massive user base and a second engineering organization.</p></li>
-                <li class="reveal" style="--d:.24s"><span class="tl-dot"></span><h3>Rebuilt for 2.0</h3><p>Rust capture and encode pipelines, native Wayland through Smithay, WebSockets by default, WebCodecs decode, and a web client rewritten around them.</p></li>
-                <li class="reveal" style="--d:.32s"><span class="tl-dot cur"></span><h3>2.1, today</h3><p>Congestion-controlled CBR by default on both transports, sessions that ride over a cut connection, several pages on one display, 10-bit video, gamepad rumble, and a security review and fuzzing of every exposed interface. Nothing in the capture stack links FFmpeg any more.</p></li>
+                <li class="reveal" data-d=".08s"><span class="tl-dot"></span><h3>Open-sourced and adopted by research</h3><p>Developed by academic researchers for HPC and scientific workloads.</p></li>
+                <li class="reveal" data-d=".16s"><span class="tl-dot"></span><h3>LinuxServer.io goes all in</h3><p>The LinuxServer.io community replaced its VNC base images with Selkies across every desktop container, bringing a massive user base and a second engineering organization.</p></li>
+                <li class="reveal" data-d=".24s"><span class="tl-dot"></span><h3>Rebuilt for 2.0</h3><p>Rust capture and encode pipelines, native Wayland through Smithay, WebSockets by default, WebCodecs decode, and a web client rewritten around them.</p></li>
+                <li class="reveal" data-d=".32s"><span class="tl-dot cur"></span><h3>2.1, today</h3><p>Congestion-controlled CBR by default on both transports, sessions that ride over a cut connection, several pages on one display, 10-bit video, gamepad rumble, and a security review and fuzzing of every exposed interface. Nothing in the capture stack links FFmpeg any more.</p></li>
             </ol>
         </div>
     </section>

@@ -69,6 +69,8 @@
             }
         });
     }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    // The delays come as data-d, since the page's CSP refuses inline style attributes
+    $$('[data-d]').forEach((el) => el.style.setProperty('--d', el.dataset.d));
     $$('.reveal').forEach((el) => revealIO.observe(el));
 
     /* ---------------------------------------------------------- counters */
