@@ -628,7 +628,6 @@ code { font-family: var(--font-mono); font-size: .9em; background: var(--glass-2
 .site-credits a { color: var(--text-3); text-decoration: underline; text-underline-offset: 2px; transition: color var(--dur); }
 .site-credits a:hover { color: var(--text-2); }
 .credit-logo img { display: inline-block; vertical-align: middle; }
-.credit-logo .credit-mascot { vertical-align: bottom; }
 :root:not([data-theme="light"]) .credit-logo .on-light, :root[data-theme="light"] .credit-logo .on-dark { display: none; }
 
 /* --------------------------------------------------------------- responsive */
